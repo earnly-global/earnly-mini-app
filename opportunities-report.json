@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-04T19:15:55.799931+00:00",
+  "run_at": "2026-12-05T01:32:17.316852+00:00",
   "new_platforms": 0,
   "new_jobs": 0,
   "archived_jobs": 0,
@@ -15,10 +15,10 @@
   "task_rejected": [],
   "quality_counts": {
     "platform_pages": 8,
-    "remote_jobs": 317,
+    "remote_jobs": 318,
     "individual_tasks": 0,
     "needs_page_review": 0
   },
-  "catalog_total": 325,
+  "catalog_total": 326,
   "archive_total": 3
 }
