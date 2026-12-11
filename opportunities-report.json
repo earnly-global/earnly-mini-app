@@ -1,12 +1,12 @@
 {
-  "run_at": "2026-12-10T22:33:07.065097+00:00",
+  "run_at": "2026-12-11T14:58:26.063628+00:00",
   "new_platforms": 0,
   "new_jobs": 0,
-  "archived_jobs": 1,
+  "archived_jobs": 2,
   "page_checks": 8,
   "source_ok": true,
   "source_error": null,
-  "direct_jobs_added": 5,
+  "direct_jobs_added": 4,
   "direct_source_errors": [],
   "crypto_added": 0,
   "crypto_rejected": [],
@@ -15,10 +15,10 @@
   "task_rejected": [],
   "quality_counts": {
     "platform_pages": 8,
-    "remote_jobs": 370,
+    "remote_jobs": 372,
     "individual_tasks": 0,
     "needs_page_review": 0
   },
-  "catalog_total": 378,
-  "archive_total": 4
+  "catalog_total": 380,
+  "archive_total": 6
 }

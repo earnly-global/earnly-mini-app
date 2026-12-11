@@ -102,5 +102,57 @@
     "website_check_note": "Website availability unknown or not checked",
     "archive_reason": "older_than_45_days_unconfirmed_open",
     "archived_at": "2026-12-10T22:33:07.065097+00:00"
+  },
+  {
+    "name": "Senior Back-end Developer",
+    "company": "Lemon.io",
+    "category": "jobs",
+    "opportunity_type": "remote_job",
+    "description": "Remote job listing. Check qualifications, location restrictions, and application status on the provider page.",
+    "url": "https://remotive.com/remote-jobs/software-development/senior-back-end-developer-2091135",
+    "payout": "Unverified",
+    "payment": "Unverified",
+    "countries": [
+      "Not verified"
+    ],
+    "verified": false,
+    "source": "Remotive",
+    "source_location_text": "Europe, USA, Canada, Australia, Singapore, Mexico, Saudi Arabia",
+    "source_published_at": "2026-10-27T12:56:13",
+    "last_discovered_at": "2026-11-12T08:15:59.375367+00:00",
+    "verification_status": "discovered_not_independently_verified",
+    "quality_type": "remote_job",
+    "payout_evidence": "not_verified",
+    "eligibility_evidence": "not_verified",
+    "task_availability": "not_verified",
+    "website_check_note": "Website availability unknown or not checked",
+    "archive_reason": "older_than_45_days_unconfirmed_open",
+    "archived_at": "2026-12-11T14:58:26.063628+00:00"
+  },
+  {
+    "name": "Senior Back-end Developerusa",
+    "company": "Lemon.io",
+    "category": "jobs",
+    "opportunity_type": "remote_job",
+    "description": "Remote employment listing, not a paid survey. Confirm eligibility and whether applications remain open on Remotive.",
+    "url": "https://remotive.com/remote-jobs/software-development/senior-back-end-developerusa-2091135",
+    "payout": "Unverified",
+    "payment": "Unverified",
+    "countries": [
+      "Not verified"
+    ],
+    "verified": false,
+    "source": "Remotive",
+    "source_location_text": "Europe, USA, Canada, Australia, Singapore, Mexico, Saudi Arabia",
+    "source_published_at": "2026-10-27T12:56:13",
+    "verification_status": "source_listed_not_independently_verified",
+    "last_discovered_at": "2026-11-23T19:09:00.424038+00:00",
+    "quality_type": "remote_job",
+    "payout_evidence": "not_verified",
+    "eligibility_evidence": "not_verified",
+    "task_availability": "not_verified",
+    "website_check_note": "Website availability unknown or not checked",
+    "archive_reason": "older_than_45_days_unconfirmed_open",
+    "archived_at": "2026-12-11T14:58:26.063628+00:00"
   }
 ]
