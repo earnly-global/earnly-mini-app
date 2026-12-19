@@ -206,5 +206,57 @@
     "website_check_note": "Website availability unknown or not checked",
     "archive_reason": "older_than_45_days_unconfirmed_open",
     "archived_at": "2026-12-17T22:00:07.063054+00:00"
+  },
+  {
+    "name": "Freelance Writer",
+    "company": "IAPWE",
+    "category": "jobs",
+    "opportunity_type": "remote_job",
+    "description": "Remote job listing. Check qualifications, location restrictions, and application status on the provider page.",
+    "url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
+    "payout": "Unverified",
+    "payment": "Unverified",
+    "countries": [
+      "Not verified"
+    ],
+    "verified": false,
+    "source": "Remotive",
+    "source_location_text": "Worldwide",
+    "source_published_at": "2026-11-04T16:53:35",
+    "last_discovered_at": "2026-11-12T08:15:59.375367+00:00",
+    "verification_status": "discovered_not_independently_verified",
+    "quality_type": "remote_job",
+    "payout_evidence": "not_verified",
+    "eligibility_evidence": "not_verified",
+    "task_availability": "not_verified",
+    "website_check_note": "Website availability unknown or not checked",
+    "archive_reason": "older_than_45_days_unconfirmed_open",
+    "archived_at": "2026-12-19T16:59:00.709575+00:00"
+  },
+  {
+    "name": "Content Reviewer - United States",
+    "company": "TELUS Digital",
+    "category": "jobs",
+    "opportunity_type": "remote_job",
+    "description": "Remote job listing. Check qualifications, location restrictions, and application status on the provider page.",
+    "url": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091166",
+    "payout": "Unverified",
+    "payment": "Unverified",
+    "countries": [
+      "Not verified"
+    ],
+    "verified": false,
+    "source": "Remotive",
+    "source_location_text": "USA",
+    "source_published_at": "2026-11-04T13:39:06",
+    "last_discovered_at": "2026-11-12T08:15:59.375367+00:00",
+    "verification_status": "discovered_not_independently_verified",
+    "quality_type": "remote_job",
+    "payout_evidence": "not_verified",
+    "eligibility_evidence": "not_verified",
+    "task_availability": "not_verified",
+    "website_check_note": "Website availability unknown or not checked",
+    "archive_reason": "older_than_45_days_unconfirmed_open",
+    "archived_at": "2026-12-19T16:59:00.709575+00:00"
   }
 ]

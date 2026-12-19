@@ -1,8 +1,8 @@
 {
-  "run_at": "2026-12-19T11:57:42.634089+00:00",
+  "run_at": "2026-12-19T16:59:00.709575+00:00",
   "new_platforms": 0,
   "new_jobs": 0,
-  "archived_jobs": 0,
+  "archived_jobs": 2,
   "page_checks": 8,
   "source_ok": true,
   "source_error": null,
@@ -15,10 +15,10 @@
   "task_rejected": [],
   "quality_counts": {
     "platform_pages": 8,
-    "remote_jobs": 408,
+    "remote_jobs": 406,
     "individual_tasks": 0,
     "needs_page_review": 0
   },
-  "catalog_total": 416,
-  "archive_total": 8
+  "catalog_total": 414,
+  "archive_total": 10
 }
