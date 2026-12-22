@@ -284,5 +284,31 @@
     "website_check_note": "Website availability unknown or not checked",
     "archive_reason": "older_than_45_days_unconfirmed_open",
     "archived_at": "2026-12-21T15:04:45.831020+00:00"
+  },
+  {
+    "name": "Tier III Service Desk Engineer",
+    "company": "Unio Digital",
+    "category": "jobs",
+    "opportunity_type": "remote_job",
+    "description": "Remote job listing. Check qualifications, location restrictions, and application status on the provider page.",
+    "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
+    "payout": "Unverified",
+    "payment": "Unverified",
+    "countries": [
+      "Not verified"
+    ],
+    "verified": false,
+    "source": "Remotive",
+    "source_location_text": "Worldwide",
+    "source_published_at": "2026-11-07T01:10:55",
+    "last_discovered_at": "2026-11-12T08:15:59.375367+00:00",
+    "verification_status": "discovered_not_independently_verified",
+    "quality_type": "remote_job",
+    "payout_evidence": "not_verified",
+    "eligibility_evidence": "not_verified",
+    "task_availability": "not_verified",
+    "website_check_note": "Website availability unknown or not checked",
+    "archive_reason": "older_than_45_days_unconfirmed_open",
+    "archived_at": "2026-12-22T13:55:21.024764+00:00"
   }
 ]
